@@ -79,6 +79,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 | ------- |
 | [0125-valid-palindrome](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0344-reverse-string) |
+| [0680-valid-palindrome-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## String
 |  |
@@ -86,6 +87,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 | [0125-valid-palindrome](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0344-reverse-string) |
+| [0680-valid-palindrome-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 ## Math
 |  |
 | ------- |
@@ -124,4 +126,8 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 |  |
 | ------- |
 | [1882-process-tasks-using-servers](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/1882-process-tasks-using-servers) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
