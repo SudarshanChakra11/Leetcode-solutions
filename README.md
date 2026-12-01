@@ -84,6 +84,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0344-reverse-string) |
 ## Math
 |  |
@@ -93,12 +94,14 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2747-count-zero-request-servers](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 ## Tree
