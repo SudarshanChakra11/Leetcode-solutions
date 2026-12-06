@@ -59,6 +59,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Array
 |  |
 | ------- |
+| [0414-third-maximum-number](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1882-process-tasks-using-servers](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/1882-process-tasks-using-servers) |
@@ -99,6 +100,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/2747-count-zero-request-servers) |
