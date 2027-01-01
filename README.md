@@ -59,6 +59,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Array
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -73,6 +74,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [3665-twisted-mirror-path-count](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/3665-twisted-mirror-path-count) |
 ## Matrix
