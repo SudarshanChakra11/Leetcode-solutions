@@ -59,6 +59,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -100,6 +101,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0414-third-maximum-number) |
@@ -109,6 +111,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2747-count-zero-request-servers](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/2747-count-zero-request-servers) |
@@ -148,9 +151,18 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
