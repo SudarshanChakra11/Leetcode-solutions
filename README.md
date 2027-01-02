@@ -59,6 +59,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -84,6 +85,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
@@ -104,6 +106,7 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -172,4 +175,12 @@ My goal is to become stronger in Data Structures and Algorithms through consiste
 | ------- |
 | [0169-majority-element](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SudarshanChakra11/Leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
